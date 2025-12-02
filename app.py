@@ -20,6 +20,7 @@ BEERS = [
         "image": "../static/BeerIcons/Bockbier.png",
         "description": "Dark, malty, caramel-forward with low bitterness.",
         "count": 30,
+        "category": "strong",
     },
     {
         "key": "duvel",
@@ -27,6 +28,7 @@ BEERS = [
         "image": "../static/BeerIcons/Duvel.png",
         "description": "Strong golden ale, high carbonation, citrus and pepper flavors.",
         "count": 30,
+        "category": "strong",
     },
     {
         "key": "hoegaarde",
@@ -34,6 +36,7 @@ BEERS = [
         "image": "../static/BeerIcons/Hoegaarde.png",
         "description": "Wheat beer with coriander and orange peel, hazy and refreshing.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "lagunitas_ipa",
@@ -41,6 +44,7 @@ BEERS = [
         "image": "../static/BeerIcons/IPA.png",
         "description": "Hoppy bitterness, citrus and pinenotes, medium body.",
         "count": 30,
+        "category": "strong",
     },
     {
         "key": "la_chouffe",
@@ -48,6 +52,7 @@ BEERS = [
         "image": "../static/BeerIcons/La_Chouffe.png",
         "description": "Belgian blond ale with fruity notes and a spicy yeast character.",
         "count": 30,
+        "category": "strong",
     },
     {
         "key": "stella_artois",
@@ -55,6 +60,7 @@ BEERS = [
         "image": "../static/BeerIcons/Stella_Artois.png",
         "description": "European lager with floral hops and a sharp, clean finish.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "triple_karmeliet",
@@ -62,6 +68,7 @@ BEERS = [
         "image": "../static/BeerIcons/Triple-Karmeliet.png",
         "description": "Belgian tripel with complex grain flavors and fruity yeast profile.",
         "count": 30,
+        "category": "strong",
     },
     {
         "key": "weihenstephaner",
@@ -69,6 +76,7 @@ BEERS = [
         "image": "../static/BeerIcons/Weihenstephaner.png",
         "description": "Classic wheat beer with banana and clove from the yeast.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "amstel_pilsener",
@@ -76,6 +84,7 @@ BEERS = [
         "image": "../static/amstel.png",
         "description": "A simple, smooth pilsner with a tiny bit of bitterness.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "corona_premier",
@@ -83,6 +92,7 @@ BEERS = [
         "image": "../static/Corona-Premier.png",
         "description": "A light and smooth beer that’s super easy to drink.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "hertog_jan_pils",
@@ -90,6 +100,7 @@ BEERS = [
         "image": "../static/hertog jan.png",
         "description": "A fuller Dutch pilsner with a richer taste than most.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "bud_light",
@@ -97,6 +108,7 @@ BEERS = [
         "image": "../static/bud light.png",
         "description": "A very light lager that’s clean and easy to sip.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "guinness",
@@ -104,6 +116,7 @@ BEERS = [
         "image": "../static/guinness.png",
         "description": "A creamy dark beer with a deep roasted flavour.",
         "count": 30,
+        "category": "strong",
     },
     {
         "key": "heineken_0",
@@ -111,6 +124,7 @@ BEERS = [
         "image": "../static/heineken.png",
         "description": "A non-alcoholic option that still tastes fresh and balanced.",
         "count": 30,
+        "category": "no-alcohol",
     },
     {
         "key": "miller_lite",
@@ -118,6 +132,7 @@ BEERS = [
         "image": "../static/miller.png",
         "description": "A crisp, low-calorie lager made for easy drinking.",
         "count": 30,
+        "category": "light",
     },
     {
         "key": "grolsch",
@@ -125,6 +140,7 @@ BEERS = [
         "image": "../static/grolsh.png",
         "description": "A refreshing pilsner with a clean, slightly hoppy taste.",
         "count": 30,
+        "category": "light",
     },
 ]
 
